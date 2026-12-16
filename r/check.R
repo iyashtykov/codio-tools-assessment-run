@@ -1,6 +1,6 @@
 # Run a Codio code test from R and wait for its result: an "add-in" in a few lines.
 #
-#   source("r/check.R")
+#   source("~/workspace/r/check.R")
 #   check_assessment("test-r-stats")
 #
 # Uses `codio-tools` by name when the stack puts it on R's PATH,

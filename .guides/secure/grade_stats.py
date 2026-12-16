@@ -36,7 +36,7 @@ def main():
     grade = round(100 * passed / len(CHECKS))
     lines.append('%d of %d checks passed' % (passed, len(CHECKS)))
     res = send_partial_v2(grade, '\n'.join(lines))
-    sys.exit(1 if res else 0)
+    sys.exit(0 if res else 1)
 
 
 main()

@@ -14,7 +14,7 @@
 		"name": "Advanced Code Test (Python Unit Test): text_tools.py",
 		"instructions": "Graded by hidden unit tests, `.guides/secure/test_text_tools.py`: 25 points per passing test.",
 		"command": "python /usr/share/codio/assessments/assessments.py",
-		"codeEnvConfig": "{\"type\":\"python\",\"subtype\":\"unittest\",\"files\":[\".guides/secure/test_text_tools.py\"],\"maxPoints\":100,\"timeout\":120,\"executable\":\"python3\",\"pythonwd\":\"\",\"partialPoints\":true}",
+		"codeEnvConfig": "{\"type\":\"python\",\"subtype\":\"unittest\",\"files\":[\".guides/secure/test_text_tools.py\"],\"maxPoints\":100,\"timeout\":120,\"executable\":\"python3\",\"pythonwd\":\".guides/secure\",\"partialPoints\":true}",
 		"timeoutSeconds": 120,
 		"metadata": {
 			"tags": [

@@ -4,8 +4,10 @@ The test `test-r-stats` grades the functions in `r/stats.R` with the hidden scri
 
 ## Run it from the R console
 
+R starts in `/home/codio`, so use paths under `~/workspace`:
+
 ```r
-source("r/check.R")
+source("~/workspace/r/check.R")
 check_assessment("test-r-stats")
 ```
 
@@ -24,7 +26,7 @@ Or with the button:
 
 ## Get 0, 50 or 100 points
 
-Edit `r/stats.R` in RStudio and save it:
+Edit `r/stats.R` (in RStudio: **File → Open File → workspace/r/stats.R**) and save it:
 
 - **50**: leave it as it is.
 - **100**: fix `my_mean` and `my_range` (the lines marked `# bug`).
