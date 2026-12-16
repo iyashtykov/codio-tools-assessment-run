@@ -1,0 +1,43 @@
+{
+	"source": {
+		"showName": true,
+		"bloomsObjectiveLevel": "3",
+		"learningObjectives": "",
+		"guidance": "",
+		"showGuidanceAfterResponseOption": {
+			"type": "Never"
+		},
+		"maxAttemptsCount": 0,
+		"points": 100,
+		"arePartialPointsAllowed": true,
+		"useMaximumScore": false,
+		"name": "Advanced Code Test (Python Unit Test): text_tools.py",
+		"instructions": "Graded by hidden unit tests, `.guides/secure/test_text_tools.py`: 25 points per passing test.",
+		"command": "python /usr/share/codio/assessments/assessments.py",
+		"codeEnvConfig": "{\"type\":\"python\",\"subtype\":\"unittest\",\"files\":[\".guides/secure/test_text_tools.py\"],\"maxPoints\":100,\"timeout\":120,\"executable\":\"python3\",\"pythonwd\":\"\",\"partialPoints\":true}",
+		"timeoutSeconds": 120,
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Advanced Code Test"
+				},
+				{
+					"name": "Content",
+					"value": "codio-tools assessment run"
+				},
+				{
+					"name": "Programming Language",
+					"value": "python"
+				}
+			],
+			"files": [
+				"python/text_tools.py",
+				".guides/secure/test_text_tools.py"
+			],
+			"opened": []
+		}
+	},
+	"taskId": "test-unittest-text",
+	"type": "test"
+}

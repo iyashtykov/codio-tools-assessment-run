@@ -1,0 +1,39 @@
+{
+	"chapter": false,
+	"closeTerminalSession": true,
+	"contentType": "markdown",
+	"files": [
+		{
+			"action": "close",
+			"path": "#tabs"
+		},
+		{
+			"action": "open",
+			"path": "#terminal: ",
+			"panel": 0
+		},
+		{
+			"action": "open",
+			"path": "python/text_tools.py",
+			"panel": 0
+		},
+		{
+			"action": "open",
+			"path": "python/calc.py",
+			"panel": 0
+		},
+		{
+			"action": "open",
+			"path": "python/sum_numbers.py",
+			"panel": 0
+		}
+	],
+	"id": "a1b2c3d4-0001-4e41-8000-000000000001",
+	"layout": "2-panels-tree",
+	"learningObjectives": "",
+	"path": [],
+	"reset": [],
+	"teacherOnly": false,
+	"title": "Python: run code tests from the terminal",
+	"type": "page"
+}

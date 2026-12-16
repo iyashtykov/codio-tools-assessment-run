@@ -1,0 +1,42 @@
+{
+	"source": {
+		"showName": true,
+		"bloomsObjectiveLevel": "3",
+		"learningObjectives": "",
+		"guidance": "",
+		"showGuidanceAfterResponseOption": {
+			"type": "Never"
+		},
+		"maxAttemptsCount": 0,
+		"points": 100,
+		"arePartialPointsAllowed": true,
+		"useMaximumScore": false,
+		"name": "Advanced Code Test (custom script): calc.py",
+		"instructions": "Graded by a hidden script, `.guides/secure/grade_calc.py`: 25 points per correct function of `python/calc.py`.",
+		"command": "python3 .guides/secure/grade_calc.py",
+		"timeoutSeconds": 60,
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Advanced Code Test"
+				},
+				{
+					"name": "Content",
+					"value": "codio-tools assessment run"
+				},
+				{
+					"name": "Programming Language",
+					"value": "python"
+				}
+			],
+			"files": [
+				"python/calc.py",
+				".guides/secure/grade_calc.py"
+			],
+			"opened": []
+		}
+	},
+	"taskId": "test-custom-calc",
+	"type": "test"
+}

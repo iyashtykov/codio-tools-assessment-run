@@ -1,0 +1,24 @@
+{
+	"chapter": false,
+	"closeTerminalSession": true,
+	"contentType": "markdown",
+	"files": [
+		{
+			"action": "close",
+			"path": "#tabs"
+		},
+		{
+			"action": "open",
+			"path": "#preview: https://{{domain8787}}/",
+			"panel": 0
+		}
+	],
+	"id": "a1b2c3d4-0002-4e41-8000-000000000002",
+	"layout": "2-panels-tree",
+	"learningObjectives": "",
+	"path": [],
+	"reset": [],
+	"teacherOnly": false,
+	"title": "RStudio: run a code test from the R console",
+	"type": "page"
+}

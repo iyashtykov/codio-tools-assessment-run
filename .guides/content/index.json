@@ -1,0 +1,19 @@
+{
+	"allowGuideClose": false,
+	"collapsedOnStart": false,
+	"hideBackToDashboard": false,
+	"hideMenu": false,
+	"hideSectionsToggle": false,
+	"lexikonTopic": "",
+	"order": [
+		"Python-code-tests-a1b2",
+		"RStudio-code-test-c3d4"
+	],
+	"protectLayout": false,
+	"scripts": [],
+	"suppressPageNumbering": false,
+	"theme": "light",
+	"title": "codio-tools assessment run",
+	"useMarkAsComplete": true,
+	"useSubmitButtons": true
+}

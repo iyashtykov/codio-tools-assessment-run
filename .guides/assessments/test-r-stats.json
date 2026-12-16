@@ -1,0 +1,42 @@
+{
+	"source": {
+		"showName": true,
+		"bloomsObjectiveLevel": "3",
+		"learningObjectives": "",
+		"guidance": "",
+		"showGuidanceAfterResponseOption": {
+			"type": "Never"
+		},
+		"maxAttemptsCount": 0,
+		"points": 100,
+		"arePartialPointsAllowed": true,
+		"useMaximumScore": false,
+		"name": "Advanced Code Test (custom script): stats.R",
+		"instructions": "Graded by a hidden script, `.guides/secure/grade_stats.py` (runs `Rscript`): 25 points per correct function of `r/stats.R`.",
+		"command": "python3 .guides/secure/grade_stats.py",
+		"timeoutSeconds": 120,
+		"metadata": {
+			"tags": [
+				{
+					"name": "Assessment Type",
+					"value": "Advanced Code Test"
+				},
+				{
+					"name": "Content",
+					"value": "codio-tools assessment run"
+				},
+				{
+					"name": "Programming Language",
+					"value": "r"
+				}
+			],
+			"files": [
+				"r/stats.R",
+				".guides/secure/grade_stats.py"
+			],
+			"opened": []
+		}
+	},
+	"taskId": "test-r-stats",
+	"type": "test"
+}
