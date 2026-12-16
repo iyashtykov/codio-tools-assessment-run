@@ -7,13 +7,13 @@
 		"showGuidanceAfterResponseOption": {
 			"type": "Never"
 		},
-		"maxAttemptsCount": 0,
+		"maxAttemptsCount": 3,
 		"points": 100,
 		"arePartialPointsAllowed": true,
 		"useMaximumScore": false,
 		"name": "Advanced Code Test (custom script): calc.py",
 		"instructions": "Graded by a hidden script, `.guides/secure/grade_calc.py`: 25 points per correct function of `python/calc.py`.",
-		"command": "python3 .guides/secure/grade_calc.py",
+		"command": "python .guides/secure/grade_calc.py",
 		"timeoutSeconds": 60,
 		"metadata": {
 			"tags": [

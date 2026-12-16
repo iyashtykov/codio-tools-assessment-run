@@ -4,7 +4,7 @@ A small Codio assignment that shows how to run code tests from the box terminal 
 `codio-tools assessment run` / `codio-tools assessment check`. These commands run the same test as the
 guide's **Check It** button, including grading files from `.guides/secure` that students cannot see.
 
-Every test uses partial points and gives **50 of 100** as shipped. A one-line change gives **100** or **0**
+Every test uses partial points, allows **3 attempts** per student and gives **50 of 100** as shipped. A one-line change gives **100** or **0**
 (see the comments at the top of each file).
 
 ## Files
@@ -25,8 +25,8 @@ Every test uses partial points and gives **50 of 100** as shipped. A one-line ch
 
 Course → **Edit Assignments → Add Assignment → Import → Git URL** with this repository's URL, then **Publish**.
 
-- **Python page only:** any stack with `python3` (for example Codio Ubuntu 26.04 or Super Stack).
-- **Both pages:** the RStudio stack below. One assignment has one stack, and `python3` is in that stack too.
+- **Python page only:** any stack where `python` runs Python 3 (for example Codio Ubuntu 26.04 or Super Stack).
+- **Both pages:** the RStudio stack below. One assignment has one stack, and `python` is in that stack too.
 
 ## Commands
 
@@ -39,6 +39,20 @@ codio-tools assessment check <runId>            # without --wait: in_progress un
 - In the **author project** a run tests the current draft and is not recorded.
 - In a **student project** a run tests the published version and counts as a Check It attempt
   (guide LAST RUN, course progress, attempt limit).
+
+## Attempt limit
+
+Each test allows 3 attempts (`maxAttemptsCount` in `.guides/assessments/*.json`). In a student project
+every `run` uses one attempt, the same as **Check It**. The 4th `run` of the same test is refused at once,
+without a `runId`:
+
+```
+ALREADY_EXISTS: Number of allowed attempts exceeded
+```
+
+`codio-tools` exits with code 1, and the guide no longer shows "N left" for that test. In a group project the
+group shares the 3 attempts. Author runs are not recorded, so the limit is reached only in a student project.
+To try it again, the teacher resets the student's assignment (or set `maxAttemptsCount` to 0 for no limit).
 
 ## RStudio stack
 

@@ -1,6 +1,6 @@
 RStudio opens on the left (port 8787). If it does not, use **Preview → RStudio** in the menu, or [open RStudio](open_preview https://{{domain8787}}/ panel=A).
 
-The test `test-r-stats` grades the functions in `r/stats.R` with the hidden script `.guides/secure/grade_stats.py` (it runs `Rscript`): 25 points per function, **50 of 100** as shipped.
+The test `test-r-stats` grades the functions in `r/stats.R` with the hidden script `.guides/secure/grade_stats.py` (it runs `Rscript`): 25 points per function, **50 of 100** as shipped, **3 attempts**.
 
 ## Run it from the R console
 
@@ -19,6 +19,8 @@ The same by hand:
 system2("/usr/share/codio-tools/codio-tools", c("assessment", "run", "test-r-stats"), stdout = TRUE)
 system2("/usr/share/codio-tools/codio-tools", c("assessment", "check", "--wait", "<runId>"))
 ```
+
+After the 3rd attempt, `check_assessment()` prints `ALREADY_EXISTS: Number of allowed attempts exceeded` and stops with "no runId in the output above".
 
 Or with the button:
 

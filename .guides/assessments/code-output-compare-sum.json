@@ -7,13 +7,13 @@
 		"showGuidanceAfterResponseOption": {
 			"type": "Never"
 		},
-		"maxAttemptsCount": 0,
+		"maxAttemptsCount": 3,
 		"points": 100,
 		"arePartialPointsAllowed": true,
 		"useMaximumScore": false,
 		"name": "Standard Code Test: sum of numbers",
-		"instructions": "Prints the sum of its arguments. Grading: `python3 python/sum_numbers.py` with 4 argument sets, 25 points each.",
-		"command": "python3 python/sum_numbers.py",
+		"instructions": "Prints the sum of its arguments. Grading: `python python/sum_numbers.py` with 4 argument sets, 25 points each.",
+		"command": "python python/sum_numbers.py",
 		"preExecuteCommand": "",
 		"options": {
 			"timeout": 30,

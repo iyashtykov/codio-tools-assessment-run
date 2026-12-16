@@ -1,4 +1,4 @@
-Three code tests grade the files in `python/`. As shipped, each one gives **50 of 100** points (partial points).
+Three code tests grade the files in `python/`. As shipped, each one gives **50 of 100** points (partial points). Each test allows **3 attempts**.
 The grading scripts and unit tests are in `.guides/secure`; students do not see that folder.
 
 | Test | Assessment id | File | Grading |
@@ -28,13 +28,26 @@ All three tests in one go:
 
 ```
 for id in code-output-compare-sum test-custom-calc test-unittest-text; do
-  rid=$(codio-tools assessment run $id | grep -o '"runId": *"[^"]*"' | cut -d'"' -f4)
-  echo "== $id ($rid)"; codio-tools assessment check --wait "$rid"
+  out=$(codio-tools assessment run $id 2>&1)
+  rid=$(echo "$out" | grep -o '"runId": *"[^"]*"' | cut -d'"' -f4)
+  echo "== $id ${rid:-(no run)}"
+  if [ -z "$rid" ]; then echo "$out"; continue; fi
+  codio-tools assessment check --wait "$rid"
 done
 ```
 
 A student's run counts as a **Check It** attempt: it shows up above under LAST RUN and in the teacher's course progress.
 In the author project, runs test the current draft and are not recorded.
+
+## Attempt limit
+
+Every run uses one of the 3 attempts, the same as **Check It**. The 4th run of a test is refused at once, without a `runId`:
+
+```
+ALREADY_EXISTS: Number of allowed attempts exceeded
+```
+
+The loop above prints this message for that test and goes on with the next one.
 
 ## Get 0, 50 or 100 points
 

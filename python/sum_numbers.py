@@ -1,7 +1,7 @@
 import sys
 
 # Standard Code Test "code-output-compare-sum".
-# Prints the sum of the numbers given as arguments, e.g. `python3 python/sum_numbers.py 1 2` -> 3.
+# Prints the sum of the numbers given as arguments, e.g. `python python/sum_numbers.py 1 2` -> 3.
 #
 # As shipped: 50 points (2 of 4 cases pass, negative numbers are skipped).
 # 100 points: remove `if n > 0` below.

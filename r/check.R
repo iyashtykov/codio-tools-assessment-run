@@ -13,7 +13,8 @@ codio_tools <- function() {
 
 check_assessment <- function(id) {
   tool <- codio_tools()
-  run <- system2(tool, c("assessment", "run", id), stdout = TRUE)
+  # stderr = TRUE: show refusals such as "Number of allowed attempts exceeded".
+  run <- suppressWarnings(system2(tool, c("assessment", "run", id), stdout = TRUE, stderr = TRUE))
   cat(run, sep = "\n")
   # `run` prints JSON with "runId"; base R has no JSON parser, so take it with a regex.
   text <- paste(run, collapse = "")
