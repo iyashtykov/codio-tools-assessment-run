@@ -20,7 +20,7 @@ check_assessment <- function(id) {
   text <- paste(run, collapse = "")
   if (!grepl('"runId"', text)) stop("no runId in the output above")
   run_id <- sub('.*"runId"[[:space:]]*:[[:space:]]*"([^"]+)".*', "\\1", text)
-  result <- system2(tool, c("assessment", "check", "--wait", run_id), stdout = TRUE)
+  result <- system2(tool, c("assessment", "status", "--wait", run_id), stdout = TRUE)
   cat(result, sep = "\n")
   invisible(result)
 }

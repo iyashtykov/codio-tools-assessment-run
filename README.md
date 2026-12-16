@@ -1,7 +1,7 @@
 # codio-tools assessment run: example
 
 A small Codio assignment that shows how to run code tests from the box terminal and from RStudio, with
-`codio-tools assessment run` / `codio-tools assessment check`. These commands run the same test as the
+`codio-tools assessment run` / `codio-tools assessment status`. These commands run the same test as the
 guide's **Check It** button, including grading files from `.guides/secure` that students cannot see.
 
 Every test uses partial points, allows **3 attempts** per student and gives **50 of 100** as shipped. A one-line change gives **100** or **0**
@@ -15,7 +15,7 @@ Every test uses partial points, allows **3 attempts** per student and gives **50
 | `python/calc.py` | Code for the Advanced Code Test `test-custom-calc` (custom grading script) |
 | `python/text_tools.py` | Code for the Advanced Code Test `test-unittest-text` (Python Unit Test) |
 | `r/stats.R` | Code for the Advanced Code Test `test-r-stats` (custom script that runs `Rscript`) |
-| `r/check.R` | `check_assessment(id)`: run + check from the R console, an "add-in" in a few lines |
+| `r/check.R` | `check_assessment(id)`: run + status from the R console, an "add-in" in a few lines |
 | `.guides/secure/` | Hidden grading scripts and unit tests |
 | `.guides/assessments/` | The four tests; the file name without `.json` is the id for `codio-tools` |
 | `.guides/content/` | Two guide pages: Python (Check It + terminal), RStudio (opens RStudio, R console) |
@@ -32,8 +32,8 @@ Course → **Edit Assignments → Add Assignment → Import → Git URL** with t
 
 ```
 codio-tools assessment run <assessment id>      # prints JSON with "runId" at once
-codio-tools assessment check --wait <runId>     # waits and prints the result (status, points, feedback)
-codio-tools assessment check <runId>            # without --wait: in_progress until it ends
+codio-tools assessment status --wait <runId>     # waits and prints the result (status, points, feedback)
+codio-tools assessment status <runId>            # without --wait: in_progress until it ends
 ```
 
 - In the **author project** a run tests the current draft and is not recorded.

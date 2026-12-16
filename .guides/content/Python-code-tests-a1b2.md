@@ -17,11 +17,11 @@ The grading scripts and unit tests are in `.guides/secure`; students do not see 
 
 ## Option 2: the terminal
 
-`run` starts a test and prints a `runId` at once; `check --wait` waits for the result and prints it as JSON:
+`run` starts a test and prints a `runId` at once; `status --wait` waits for the result and prints it as JSON:
 
 ```
 codio-tools assessment run test-custom-calc
-codio-tools assessment check --wait <runId>
+codio-tools assessment status --wait <runId>
 ```
 
 All three tests in one go:
@@ -32,7 +32,7 @@ for id in code-output-compare-sum test-custom-calc test-unittest-text; do
   rid=$(echo "$out" | grep -o '"runId": *"[^"]*"' | cut -d'"' -f4)
   echo "== $id ${rid:-(no run)}"
   if [ -z "$rid" ]; then echo "$out"; continue; fi
-  codio-tools assessment check --wait "$rid"
+  codio-tools assessment status --wait "$rid"
 done
 ```
 

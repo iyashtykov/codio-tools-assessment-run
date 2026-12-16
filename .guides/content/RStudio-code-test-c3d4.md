@@ -11,13 +11,13 @@ source("~/workspace/r/check.R")
 check_assessment("test-r-stats")
 ```
 
-`r/check.R` is a small "add-in": it calls `codio-tools assessment run`, takes the `runId` from the output and calls `codio-tools assessment check --wait`. It uses `codio-tools` by name if R finds it (`Sys.which("codio-tools")`), otherwise the full path `/usr/share/codio-tools/codio-tools`.
+`r/check.R` is a small "add-in": it calls `codio-tools assessment run`, takes the `runId` from the output and calls `codio-tools assessment status --wait`. It uses `codio-tools` by name if R finds it (`Sys.which("codio-tools")`), otherwise the full path `/usr/share/codio-tools/codio-tools`.
 
 The same by hand:
 
 ```r
 system2("/usr/share/codio-tools/codio-tools", c("assessment", "run", "test-r-stats"), stdout = TRUE)
-system2("/usr/share/codio-tools/codio-tools", c("assessment", "check", "--wait", "<runId>"))
+system2("/usr/share/codio-tools/codio-tools", c("assessment", "status", "--wait", "<runId>"))
 ```
 
 After the 3rd attempt, `check_assessment()` prints `ALREADY_EXISTS: Number of allowed attempts exceeded` and stops with "no runId in the output above".
